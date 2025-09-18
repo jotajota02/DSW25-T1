@@ -1,0 +1,15 @@
+{
+    // Nombre del contenedor.
+    "name": "PHP_Tema1",
+    
+    // Imagen base para el contenedor. Buscamos un PHP oficial y simple.
+    "image": "php:8.4-rc-cli-bookworm",
+
+    "forwardPorts": [
+        8080
+    ],
+    "features": {
+        "ghcr.io/devcontainers/features/git:1": {}
+    },
+    "postStartCommand": "php -S 0.0.0.0:8000 -t public/"
+}
